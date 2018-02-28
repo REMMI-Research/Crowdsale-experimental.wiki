@@ -1,1 +1,1 @@
-All rights reserved, the VRENAR Project 2018. CCBY-4.0
+All rights reserved, the VRENAR Project Wiki 2018. CC-BY 4.0
