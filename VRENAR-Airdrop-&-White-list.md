@@ -1,0 +1,1 @@
+##  To get yourself onto the VRENAR Airdrop and White-list; create a (or use your existing) GitHub account to apply as a VRENAR contributor, and add your details to this page in the same form as mine below:
