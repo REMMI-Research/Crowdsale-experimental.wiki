@@ -1,1 +1,1 @@
-##  To get yourself onto the VRENAR Airdrop and White-list; create a (or use your existing) GitHub account to apply as a VRENAR contributor, and add your details to this page in the same form as mine below:
+##  The Airdrop and Whitelist has been moved to https://gitter.im/VR-enabled-AR-VRENAR-users/Lobby. Only about 4 days left of the Airdrop now, and still no takers so far. So if you want some freebies, go and get in there quick.
