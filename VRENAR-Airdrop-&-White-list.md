@@ -1,1 +1,1 @@
-##  The Airdrop and Whitelist has been moved to https://gitter.im/VR-enabled-AR-VRENAR-users/Lobby. Only about 4 days left of the Airdrop now, and still no takers so far. So if you want some freebies, go and get in there quick.
+##  The Airdrop and Whitelist has been moved to https://gitter.im/VR-enabled-AR-VRENAR-users/Lobby. Only about 4 days left of the Airdrop now, and still no takers so far. So if you want some freebies, go and get in there quick!
